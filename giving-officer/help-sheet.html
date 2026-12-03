@@ -4,47 +4,36 @@
 <meta charset="utf-8">
 <title>Giving Officer Help Sheet – Isle of Wight</title>
 <style>
-  @page { size: A4; margin: 14mm 13mm 16mm 13mm; }
-  :root { --ink:#1d2430; --muted:#5b6472; --accent:#5b2a86; --accent-soft:#f1eaf8; --teal:#0f6e6e; --teal-soft:#e6f3f2; --amber:#9a5b00; --amber-soft:#fdf3e1; --line:#d9dde3; }
-  * { box-sizing: border-box; }
-  body { font-family: Carlito, Calibri, "Liberation Sans", Arial, sans-serif; color: var(--ink); font-size: 9.3pt; line-height: 1.32; margin: 0; }
-  h1 { font-size: 21pt; margin: 0 0 2mm; color: var(--accent); letter-spacing: -0.3px; }
-  h2 { font-size: 12.5pt; margin: 0 0 2.5mm; padding: 1.6mm 3mm; background: var(--accent); color: #fff; border-radius: 2px; }
-  h3 { font-size: 9.8pt; margin: 3mm 0 1.2mm; color: var(--accent); }
-  p { margin: 0 0 1.8mm; }
-  ul, ol { margin: 0 0 2mm; padding-left: 4.5mm; }
-  li { margin-bottom: 0.7mm; }
-  a { color: var(--teal); text-decoration: none; word-break: break-all; }
-  .page { page-break-after: always; }
-  .page:last-child { page-break-after: auto; }
-  .sub { color: var(--muted); font-size: 10pt; margin-bottom: 4mm; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
-  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
-  .card { border: 1px solid var(--line); border-radius: 3px; padding: 2.6mm 3mm; break-inside: avoid; }
-  .card h3 { margin-top: 0; }
-  .tint { background: var(--accent-soft); border-color: #ddd0ec; }
-  .teal { background: var(--teal-soft); border-color: #c5e2df; }
-  .teal h3 { color: var(--teal); }
-  .warn { background: var(--amber-soft); border-color: #f0d9b0; }
-  .warn h3 { color: var(--amber); }
-  table { width: 100%; border-collapse: collapse; margin: 1mm 0 2.5mm; break-inside: avoid; }
-  th, td { text-align: left; vertical-align: top; padding: 1.3mm 2mm; border-bottom: 1px solid var(--line); }
-  th { background: #f4f5f7; font-size: 8.4pt; }
+  @page { size: A4; margin: 20mm 20mm 20mm 20mm; }
+  body { font-family: Carlito, Calibri, Arial, sans-serif; color: #000; font-size: 11pt; line-height: 1.4; margin: 0; }
+  h1 { font-size: 20pt; margin: 0 0 1mm; }
+  .sub { color: #444; font-size: 10.5pt; margin-bottom: 6mm; }
+  h2 { font-size: 15pt; margin: 8mm 0 3mm; padding-bottom: 1mm; border-bottom: 1.5px solid #000; break-after: avoid; }
+  h3 { font-size: 12pt; margin: 5mm 0 1.5mm; break-after: avoid; }
+  p { margin: 0 0 2mm; }
+  ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  a { color: #000; }
+  .page { break-before: auto; }
+  .grid2, .grid3 { display: block !important; }
+  .card, .tint, .teal, .warn { border: none; background: none; padding: 0; margin: 0 0 2mm; }
+  .stat { display: inline-block; margin: 0 8mm 2mm 0; text-align: left; vertical-align: top; }
+  .big { font-size: 13pt; font-weight: bold; }
+  .stat .lbl { font-size: 10pt; color: #333; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 3mm; break-inside: avoid; }
+  th, td { text-align: left; vertical-align: top; padding: 1.2mm 2mm 1.2mm 0; border-bottom: 1px solid #ccc; }
+  th { font-weight: bold; border-bottom: 1px solid #000; }
   .k { font-weight: bold; }
-  .big { font-size: 15pt; font-weight: bold; color: var(--accent); line-height: 1.1; }
-  .stat { text-align: center; padding: 2.2mm; }
-  .stat .lbl { font-size: 7.8pt; color: var(--muted); }
-  .small { font-size: 7.8pt; color: var(--muted); }
+  .small { font-size: 10pt; color: #333; }
   .tick li { list-style: none; position: relative; }
-  .tick li::before { content: "☐"; position: absolute; left: -4.5mm; color: var(--accent); }
-  .email { border: 1px solid var(--line); border-left: 3px solid var(--teal); border-radius: 2px; padding: 3mm 3.5mm; background: #fbfcfc; font-size: 8.7pt; break-inside: avoid-page; }
-  .email .subj { font-weight: bold; color: var(--teal); margin-bottom: 2mm; }
-  .email ol { padding-left: 5mm; }
-  .tag { display: inline-block; font-size: 7.2pt; padding: 0.3mm 1.6mm; border-radius: 8px; background: var(--amber-soft); color: var(--amber); border: 1px solid #f0d9b0; vertical-align: middle; }
-  .qa dt { font-weight: bold; margin-top: 1.8mm; color: var(--accent); }
-  .qa dd { margin: 0.4mm 0 0 0; }
-  .mt { margin-top: 3mm; }
-  .toc li { margin-bottom: 0.9mm; }
+  .tick li::before { content: "☐"; position: absolute; left: -5.5mm; }
+  .email { border: 1px solid #999; padding: 4mm 5mm; margin: 0 0 5mm; break-inside: avoid; }
+  .email .subj { font-weight: bold; font-size: 12pt; margin-bottom: 2mm; }
+  .tag { font-size: 9pt; font-style: italic; }
+  .qa dt { font-weight: bold; margin-top: 2.5mm; }
+  .qa dd { margin: 0.5mm 0 0 0; }
+  .mt { margin-top: 0; }
+  .emails-start { break-before: page; }
 </style>
 </head>
 <body>
@@ -85,7 +74,7 @@
   </div>
 
   <h3 class="mt">Diocese in numbers</h3>
-  <div class="grid3" style="grid-template-columns: repeat(6,1fr); gap:2mm;">
+  <div class="grid3" >
     <div class="card stat"><div class="big">129</div><div class="lbl">parishes</div></div>
     <div class="card stat"><div class="big">~8,000</div><div class="lbl">worshippers</div></div>
     <div class="card stat"><div class="big">£4.4m</div><div class="lbl">parish share raised a year</div></div>
@@ -180,7 +169,7 @@
 </section>
 
 <!-- ============ PAGE 3: PGS JOINING CHECKLIST ============ -->
-<section class="page" style="break-before: page;">
+<section class="page">
   <h2>3 · PGS: how a parish joins (checklist)</h2>
 
   <div class="grid2">
@@ -490,7 +479,7 @@
 
 <!-- ============ PAGE 8: EMAIL TEMPLATES ============ -->
 <section class="page">
-  <h2>8 · Email templates</h2>
+  <h2 class="emails-start">8 · Email templates</h2>
   <p class="small">Replace the [brackets]. Never ask for bank details by email: they go on the paper form with a paying-in slip.</p>
 
   <div class="email">
@@ -515,7 +504,7 @@
 </section>
 
 <section class="page">
-  <h2>8 · Email templates (continued)</h2>
+  
 
   <div class="email">
     <div class="subj">B · Reply to a parish asking about contactless or online giving</div>
