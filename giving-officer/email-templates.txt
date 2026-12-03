@@ -1,0 +1,105 @@
+GIVING OFFICER EMAIL TEMPLATES (copy and paste, then replace the [brackets])
+Never ask for bank details by email: they go on the paper form with a paying-in slip.
+
+======================================================================
+A · Reply to a parish asking to join the Parish Giving Scheme
+======================================================================
+
+Subject: Joining the Parish Giving Scheme – [Parish name]
+
+Dear [Name],
+
+Thank you for getting in touch about the Parish Giving Scheme (PGS). It's a great step, and I'd be glad to help you through it. PGS is free for parishes in our diocese. It handles regular Direct Debit and one-off gifts and claims the Gift Aid for you. Givers can also choose to raise their gift each year in line with inflation.
+
+So that I can send you the right form and get things moving, could you let me know:
+
+1. Which church or churches this is for. Is it a single church, or several churches you'd like registered as one parish? Do you also want a separate restricted fund (for example a building fund)?
+
+2. Your PGS parish code, if you have it. If not, I can find it for you.
+
+3. The name, email and phone number of your treasurer.
+
+4. Who will be your PGS statement receiver (the person who can view statements online)? This can be the treasurer or someone else. You can have up to two nominated contacts.
+
+5. Whether the PCC has discussed and agreed to join, and whether you have an incumbent at the moment or are in vacancy. This affects who signs the form.
+
+6. Roughly how people give at the moment (standing orders, envelopes, cash, contactless) and about how many regular givers you have.
+
+7. Whether you use the diocese's central Gift Aid scheme, so we can avoid any double claiming when givers move across.
+
+8. When you'd like to launch. Is there a Sunday or giving review you'd like to link it to? I'd be happy to come and speak at a service or a PCC meeting.
+
+Once I hear back, I'll send the registration form. It needs signing by the treasurer, the 1st churchwarden and the incumbent (or a 2nd churchwarden in a vacancy). Please return it to me with a paying-in slip for the parish account. For security, please don't send bank details by email. I'll check it and pass it to PGS, who will then set up your online access and your parish giving page and QR code.
+
+With every blessing,
+Joe Shurmer
+Giving Advisor, Isle of Wight · Diocese of Portsmouth
+joseph.shurmer@portsmouth.anglican.org
+
+
+======================================================================
+B · Reply to a parish asking about contactless or online giving
+======================================================================
+
+Subject: Contactless and online giving – [Parish name]
+
+Dear [Name],
+
+Thank you for your message. Digital giving can make a real difference: in 2025 the average parish raised £2,760 through contactless giving alone. To point you to the best option, could you tell me:
+
+1. What would you like people to be able to do: give in church by card, give online, scan a QR code, give at events, or all of these?
+
+2. Are you already registered with the Parish Giving Scheme? Do you have a Parish Buying account?
+
+3. Is there reliable wifi or mobile signal where a device would go, and a power point nearby?
+
+4. Roughly how many visitors, weddings and funerals do you have? This helps decide which device suits you.
+
+5. Do you have a budget in mind for a device?
+
+6. Who would set it up and look after it?
+
+7. How do you currently claim Gift Aid? Do you use the diocesan central scheme and GASDS?
+
+The Church of England recommends two free online options, the Parish Giving Scheme and Give A Little (free Premium account through Parish Buying). Recommended contactless devices are listed on Parish Buying. Once I hear back, I'll suggest a set-up and help you get going.
+
+With every blessing,
+Joe
+
+
+======================================================================
+C · Offering Cornerstone or a giving review
+======================================================================
+
+Subject: Growing giving at [Parish name] – Cornerstone
+
+Dear [Name],
+
+I wanted to tell you about Cornerstone, a free online tool from the Church of England. It uses your Parish Returns to show how your giving compares with similar churches. It then offers short, practical "pathways" (no step longer than 30 minutes) and a database of more than 900 grants. I can give you access and support you through it. Could you let me know:
+
+1. Who would be the main contact, and would a small group (treasurer, churchwarden, clergy, a Giving Champion) be willing to look at it together?
+
+2. Is your latest Parish Return submitted?
+
+3. What are your current priorities: regular giving, digital giving, a building project, grants, or legacies?
+
+4. Would a short visit to your PCC, or a slot at a Sunday service, be helpful?
+
+With every blessing,
+Joe
+
+
+======================================================================
+D · Joining the diocese's central Gift Aid scheme
+======================================================================
+
+Subject: Central Gift Aid scheme – [Parish name]
+
+Dear [Name],
+
+The diocese's Centralised Tax Recovery Scheme claims Gift Aid for you each month and pays it straight into your account. There's no joining fee, no maintenance fee and nothing deducted. To join, please complete the Request Form and Data Consent Form on the Gift Aid page for treasurers and send them to giftaid@portsmouth.anglican.org. Could you also let me know roughly how many Gift Aid givers you have, whether you currently claim GASDS on plate and contactless gifts, and whether any givers use the Parish Giving Scheme (PGS claims their Gift Aid separately)?
+
+With every blessing,
+Joe
+
+
