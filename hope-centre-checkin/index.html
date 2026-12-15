@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hope Centre check-in</title>
-<meta name="claude:search" content="A working mock-up of a sign-in kiosk and attendance reporting tool for a church community centre. Visitors tap the group they are attending and find their name or register once; staff see today's register and build funder reports with visit counts, new people, age bands and postcode areas. Like a visitor management or check-in app with a grant reporting dashboard.">
+<meta name="claude:search" content="A working mock-up of a sign-in kiosk and attendance reporting tool for a church community centre, covering drop-ins, an orchestra, youth groups, worship and discipleship groups. Visitors tap the group they are attending and find their name or register once, picking their area from buttons; staff see today's register with consent-form flags for under-18s and build funder or group reports with visit counts, new people, age bands and home areas. Like a visitor management or check-in app with a grant reporting dashboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -60,6 +60,8 @@ main{flex:1}
 .chips span{display:block;padding:12px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.6);font-weight:600;cursor:pointer;min-height:48px}
 .chips input:checked+span{background:var(--gold);color:var(--gink);border-color:var(--gold)}
 .chips input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.ynote{margin:0;background:var(--gold);color:var(--gink);border-radius:14px;padding:14px 18px;font-weight:600;font-size:17px}
+.ynote[hidden]{display:none}
 .chk{display:flex!important;grid-template-columns:none;align-items:flex-start;gap:12px;font-weight:400!important;font-size:16px!important}
 .chk input{width:28px;height:28px;flex:none;margin-top:2px;accent-color:var(--gold)}
 .done{text-align:center;padding-top:10px}
@@ -139,7 +141,7 @@ blockquote{margin:0;padding:18px 20px;background:var(--soft);border-radius:14px;
     <a href="#connect">How it fits together</a>
   </nav>
 </header>
-<p class="demo">Working mock-up with made-up groups, people and numbers. Nothing is saved; refresh to start again. The arch mark stands in for your logo.</p>
+<p class="demo">Working mock-up. The groups are yours; the days, times, people, numbers and funders are made up, and Youth Alpha and youth worship are shown as if already running. Nothing is saved; refresh to start again. The arch mark stands in for your logo.</p>
 <main>
   <section id="v-kiosk" class="view band"><div id="kio"></div></section>
 
@@ -188,14 +190,14 @@ blockquote{margin:0;padding:18px 20px;background:var(--soft);border-radius:14px;
 
     <div class="cols">
       <div><h2>Things to get right</h2><ul>
-        <li><b>Collect only what funders ask for.</b> The first half of a postcode instead of an address, an age band instead of a date of birth.</li>
+        <li><b>Collect only what funders ask for.</b> People tap the area of Newport they live in rather than typing an address or postcode, and pick an age band instead of giving a date of birth. "Rather not say" is always there.</li>
         <li><b>Privacy on the screen itself.</b> Names show as first name and initial, and only after someone starts typing, so nobody can scroll through a list of visitors.</li>
         <li><b>A way to come without giving a name.</b> Some people won't, and they still count in your numbers.</li>
         <li><b>Consent and a privacy notice</b> people can read before they register, a set time after which old records are deleted, and a short data protection impact assessment, since some visitors may be vulnerable.</li>
-        <li><b>Children</b> counted as a number with the adult who brought them, unless a group needs its own registration for safeguarding.</li>
+        <li><b>Young people.</b> Aspire, Youth Alpha and youth worship will have under-18s signing themselves in. They can sign in straight away, but the register flags anyone whose parent or carer consent form isn't in yet, so leaders can follow it up. Under-13s should be registered by a parent or carer.</li>
       </ul></div>
       <div><h2>Questions for us to settle</h2><ul>
-        <li>Which groups run in the Hope Centre, on which days, and who runs each one?</li>
+        <li>The days, times and leaders for Revive, Aspire and each discipleship group, and when Youth Alpha and youth worship will start.</li><li>Is there a main worship service as well as the youth one?</li><li>For young people, are consent forms on paper, or should they be online and linked to the register?</li>
         <li>What does each funder ask you to report? Their report forms or grant letters would tell me exactly which numbers to build.</li>
         <li>Does ChurchSuite hold Hope Centre visitors today, or only church members? Which ChurchSuite modules do you have?</li>
         <li>One tablet at reception, or one per room?</li>
@@ -231,26 +233,26 @@ const pick=a=>a[Math.floor(R()*a.length)];
 const wpick=(a,w)=>{let r=R()*w.reduce((x,y)=>x+y,0);for(let i=0;i<a.length;i++){r-=w[i];if(r<=0)return a[i]}return a[a.length-1]};
 
 const G=[
- {id:'warm',name:'Warm Space café',days:[1,3,5],time:'10am–2pm',t0:600,room:'Café',col:'#d9572b',avg:22,winter:1,ageW:[2,6,14,34,44],fu:['warm']},
- {id:'pantry',name:'Food pantry',days:[2,4],time:'11am–1pm',t0:660,room:'Hall',col:'#1f7a8c',avg:24,winter:1,ageW:[2,12,34,38,14],fu:['council','food']},
- {id:'english',name:'English conversation',days:[2,5],time:'2pm–3:30pm',t0:840,room:'Upper room',col:'#5b4bb7',avg:12,ageW:[3,34,46,15,2],fu:['diocese']},
- {id:'money',name:'Money course',days:[2],time:'6:30pm–8:30pm',t0:1110,room:'Upper room',col:'#a8740a',avg:9,ageW:[0,18,44,32,6],fu:['council']},
- {id:'toddler',name:'Little Lights toddlers',days:[3],time:'9:30am–11am',t0:570,room:'Hall',col:'#c2185b',avg:14,kids:1,ageW:[2,22,64,10,2],fu:['council']},
- {id:'job',name:'Job club',days:[4],time:'1:30pm–3:30pm',t0:810,room:'Café',col:'#3d6e9e',avg:8,ageW:[4,36,36,24,0],fu:['council']},
- {id:'lunch',name:'Community lunch',days:[5],time:'12:30pm–1:30pm',t0:750,room:'Café',col:'#a0522d',avg:30,winter:1,ageW:[1,4,12,33,50],fu:['warm','diocese']}
+ {id:'revive',name:'Revive drop-in',days:[2,4],time:'10am–1pm',t0:600,room:'Café',col:'#d9572b',avg:22,winter:1,ageW:[0,1,8,24,40,27],fu:['warm','council']},
+ {id:'aspire',name:'Aspire orchestra',days:[3],time:'4:30pm–6pm',t0:990,room:'Hall',col:'#5b4bb7',avg:18,youth:1,ageW:[6,58,14,10,10,2],fu:['arts','council']},
+ {id:'alpha',name:'Youth Alpha',days:[4],time:'7pm–8:30pm',t0:1140,room:'Upper room',col:'#1f7a8c',avg:12,youth:1,wk:5,ageW:[0,80,20,0,0,0],fu:['youth','diocese']},
+ {id:'yworship',name:'Youth worship',days:[0],time:'6pm–7:30pm',t0:1080,room:'Hall',col:'#c2185b',avg:24,youth:1,wk:9,ageW:[2,62,30,4,2,0],fu:['youth','diocese']},
+ {id:'discmon',name:'Discipleship group (Monday)',days:[1],time:'7:30pm–9pm',t0:1170,room:'Upper room',col:'#a8740a',avg:9,ageW:[0,0,18,40,32,10],fu:['diocese']},
+ {id:'disctue',name:'Discipleship group (Tuesday)',days:[2],time:'7pm–8:30pm',t0:1140,room:'Upper room',col:'#3d6e9e',avg:8,ageW:[0,0,10,30,40,20],fu:['diocese']}
 ];
 const GM=Object.fromEntries(G.map(g=>[g.id,g]));
-const F=[{id:'all',name:'All Hope Centre activity'},{id:'warm',name:'Warm spaces grant'},{id:'council',name:'City council wellbeing fund'},{id:'diocese',name:'Diocesan mission fund'},{id:'food',name:'Food poverty partnership'}];
-const AGES=['Under 18','18–25','26–40','41–64','65+'];
-const PCS=['NP20','NP19','NP10','NP18','NP11','NP44','Other'],PCW=[38,30,10,7,5,5,5];
+const F=[{id:'all',name:'All Hope Centre activity'},{id:'warm',name:'Warm spaces grant'},{id:'council',name:'City council wellbeing fund'},{id:'youth',name:'Youth work grant'},{id:'arts',name:'Arts and music fund'},{id:'diocese',name:'Diocesan mission fund'}];
+const AGES=['Under 11','11–17','18–25','26–40','41–64','65+'];
+const YOUNG=new Set(['Under 11','11–17']);
+const PCS=['City centre','Stow Hill','Pillgwenlly','Maindee','Gaer','Shaftesbury','St Julians','Lliswerry','Bettws','Malpas','Ringland','Elsewhere in Newport','Outside Newport','Rather not say'],PCW=[16,10,14,12,6,4,5,6,4,4,4,8,4,3];
 const FIRST=['Sarah','James','Aisha','Tom','Megan','Rhys','Fatima','Gareth','Chloe','Dylan','Priya','Owen','Hannah','Mohammed','Bethan','Callum','Zainab','Lewis','Ffion','Daniel','Grace','Kai','Siân','Mark','Olivia','Ahmed','Carys','Jack','Amina','Lee','Rachel','Ellis','Nadia','Huw','Jade','Ryan','Leah','Ibrahim','Kerry','Steve','Maria','Dawn','Paul','Yusuf','Tracey','Gwen','Sam','Elena','Joan','Pat','Brian','Ruth','Kofi','Lowri','Darren','Maya','Tariq','Emma','Ben','Sue'];
 const LAST=['Jones','Williams','Davies','Evans','Thomas','Roberts','Hughes','Lewis','Morgan','Griffiths','Price','Khan','Ali','Begum','Edwards','Phillips','Walker','Ahmed','Powell','Watkins','Bevan','Rees','Hussain','Novak','Popescu','Okafor','Clarke','Hall','Owen','James'];
 
 const people=[],recs=[],regs={};let rid=0;
 const P=id=>people[id-1];
-const mk=(g,j)=>{const p={id:people.length+1,f:pick(FIRST),l:pick(LAST),pc:wpick(PCS,PCW),age:wpick(AGES,g.ageW),j,fr:.35+R()*.6};people.push(p);return p};
+const mk=(g,j)=>{const p={id:people.length+1,f:pick(FIRST),l:pick(LAST),pc:wpick(PCS,PCW),age:wpick(AGES,g.ageW),j,fr:.35+R()*.6};p.form=YOUNG.has(p.age)&&R()<.12;people.push(p);return p};
 const short=p=>`${p.f} ${p.l[0]}.`;
-G.forEach(g=>{regs[g.id]=[];for(let i=0;i<Math.round(g.avg*1.3);i++)regs[g.id].push(mk(g,BEFORE).id)});
+G.forEach(g=>{regs[g.id]=[];const j=g.wk?ds(new Date(SY,8,1+g.wk*7)):BEFORE;for(let i=0;i<Math.round(g.avg*1.3);i++)regs[g.id].push(mk(g,j).id)});
 
 function session(g,day,prog,share){
   const trend=g.winter?1+.35*prog:1+.08*prog;
@@ -259,14 +261,14 @@ function session(g,day,prog,share){
   for(const id of pool){if(who.length>=n)break;if(R()<P(id).fr)who.push(id)}
   let nn=(R()<.45?1:0)+(R()<.18?1:0);if(share<1)nn=Math.min(nn,1);
   for(let i=0;i<nn;i++){const p=mk(g,day);regs[g.id].push(p.id);if(R()<.25){const o=pick(G);if(o!==g)regs[o.id].push(p.id)}who.push(p.id)}
-  who.forEach(id=>recs.push({id:++rid,d:day,t:tm(g.t0+Math.floor(R()*45)),g:g.id,p:id,x:g.kids?1+(R()<.35?1:0):(R()<.07?1:0),k:'in'}));
-  if(R()<.5)recs.push({id:++rid,d:day,t:tm(g.t0+Math.floor(R()*60)),g:g.id,p:null,x:0,k:'in'});
-  if(g.id==='pantry'&&share===1)recs.push({id:++rid,d:day,t:tm(g.t0+110),g:g.id,p:null,x:0,k:'head',n:3+Math.floor(R()*6)});
+  who.forEach(id=>recs.push({id:++rid,d:day,t:tm(g.t0+Math.floor(R()*45)),g:g.id,p:id,x:R()<.07?1:0,k:'in'}));
+  if(!g.youth&&R()<.5)recs.push({id:++rid,d:day,t:tm(g.t0+Math.floor(R()*60)),g:g.id,p:null,x:0,k:'in'});
+  if(g.id==='revive'&&share===1)recs.push({id:++rid,d:day,t:tm(g.t0+110),g:g.id,p:null,x:0,k:'head',n:3+Math.floor(R()*6)});
 }
 const s0=pd(START),span=Math.max((pd(TODAY)-s0)/864e5,1);
 for(const d=new Date(s0);ds(d)<TODAY;d.setDate(d.getDate()+1)){
   const day=ds(d),wd=d.getDay(),prog=(d-s0)/864e5/span;
-  for(const g of G){if(!g.days.includes(wd))continue;if(g.kids&&d.getMonth()===9&&d.getDate()>=26)continue;session(g,day,prog,1)}
+  for(const g of G){if(!g.days.includes(wd))continue;if(g.wk&&d-s0<g.wk*7*864e5)continue;if(g.youth&&d.getMonth()===9&&d.getDate()>=26)continue;session(g,day,prog,1)}
 }
 const todays=()=>G.filter(g=>g.days.includes(now.getDay()));
 {const tg=[...todays()].sort((a,b)=>a.t0-b.t0);if(tg[0])session(tg[0],TODAY,1,.6)}
@@ -304,18 +306,20 @@ function kiosk(){
     <form class="kform" id="kform">
       <label for="nf">First name<input id="nf" type="text" required autocomplete="off" autocapitalize="words"></label>
       <label for="nl">Surname<input id="nl" type="text" autocomplete="off" autocapitalize="words"></label>
-      <label for="npc">Postcode <small>We only keep the first half, e.g. NP20</small><input id="npc" type="text" autocomplete="off" autocapitalize="characters"></label>
       <fieldset><legend>Your age</legend><div class="chips">${AGES.map((a,i)=>`<label><input type="radio" name="age" value="${i}"><span>${a}</span></label>`).join('')}<label><input type="radio" name="age" value="-1"><span>Rather not say</span></label></div></fieldset>
+      <p class="ynote" id="ynote" hidden>Under 18? You can sign in today. One of the leaders will give you a short consent form for a parent or carer to fill in.</p>
+      <fieldset><legend>Where do you live? <small>Tap the nearest. No address or postcode needed.</small></legend><div class="chips">${PCS.map((a,i)=>`<label><input type="radio" name="area" value="${i}"><span>${a}</span></label>`).join('')}</div></fieldset>
       <label for="nc">Phone or email <small>Optional, so we can tell you if a session is cancelled</small><input id="nc" type="text" autocomplete="off"></label>
       <label class="chk" for="nok"><input type="checkbox" id="nok" required><span>Keep my details so I can sign in quickly next time. Only the Hope Centre team can see them. Ask any of us for the privacy notice.</span></label>
       <div class="krow"><button class="btn big">Sign me in</button></div>
     </form>`;
     $('#nf').focus();
+    $('#kform').addEventListener('change',()=>{const a=document.querySelector('input[name=age]:checked');$('#ynote').hidden=!(a&&YOUNG.has(AGES[a.value]))});
     $('#kform').addEventListener('submit',e=>{e.preventDefault();
       const f=$('#nf').value.trim();if(!f)return;
-      const raw=$('#npc').value.toUpperCase().replace(/\s+/g,' ').trim(),m=raw.match(/^[A-Z]{1,2}\d{1,2}[A-Z]?/);
-      const a=document.querySelector('input[name=age]:checked');
-      const p={id:people.length+1,f,l:$('#nl').value.trim()||'?',pc:m?m[0]:'Not given',age:a&&a.value>=0?AGES[a.value]:'Not given',j:TODAY,fr:.6};
+      const a=document.querySelector('input[name=age]:checked'),ar=document.querySelector('input[name=area]:checked');
+      const age=a&&a.value>=0?AGES[a.value]:'Not given';
+      const p={id:people.length+1,f,l:$('#nl').value.trim()||'?',pc:ar?PCS[ar.value]:'Rather not say',age,form:YOUNG.has(age),j:TODAY,fr:.6};
       people.push(p);regs[K.g].push(p.id);checkIn(p.id);});
   }else if(K.step==='done'){
     const g=GM[K.g],p=K.rec.p?P(K.rec.p):null;
@@ -332,7 +336,8 @@ function names(){
   const reg=new Set(regs[K.g]);
   const hits=people.filter(p=>`${p.f} ${p.l}`.toLowerCase().startsWith(q)||p.l.toLowerCase().startsWith(q))
     .sort((a,b)=>(reg.has(b.id)-reg.has(a.id))||a.f.localeCompare(b.f)).slice(0,9);
-  box.innerHTML=hits.length?hits.map(p=>`<button data-p="${p.id}">${esc(short(p))}<small>${esc(p.pc)}</small></button>`).join(''):"<p>No match yet. If it's your first time, tap I'm new here.</p>";
+  const cnt={};hits.forEach(p=>cnt[short(p)]=(cnt[short(p)]||0)+1);
+  box.innerHTML=hits.length?hits.map(p=>`<button data-p="${p.id}">${esc(cnt[short(p)]>1?`${p.f} ${p.l.slice(0,3)}.`:short(p))}${reg.has(p.id)?'<small>Comes to this group</small>':''}</button>`).join(''):"<p>No match yet. If it's your first time, tap I'm new here.</p>";
 }
 function checkIn(pid){
   const ex=pid&&recs.find(r=>r.d===TODAY&&r.g===K.g&&r.p===pid&&r.k==='in');
@@ -373,10 +378,11 @@ function today(){
     <p class="empty" style="margin:0 0 8px">${esc(g.time)} · ${esc(g.room)}</p>
     ${list.length?`<ul class="reg">${list.map(r=>{const p=r.p&&P(r.p);
       const who=r.k==='head'?`Headcount: ${r.n} people`:p?esc(`${p.f} ${p.l}`):'Guest, no name given';
-      return `<li><time>${r.t}</time><span>${who}</span>${p&&p.j===TODAY?'<b class="tag">New</b>':''}${r.x?`<b class="tag plain">+${r.x}</b>`:''}<button class="x" data-del="${r.id}" aria-label="Remove">×</button></li>`}).join('')}</ul>`:'<p class="empty">Nobody signed in yet.</p>'}</div>`}).join('')
+      return `<li><time>${r.t}</time><span>${who}</span>${p&&p.j===TODAY?'<b class="tag">New</b>':''}${p&&p.form?`<button class="tag" style="border:0;cursor:pointer;min-height:32px" data-form="${p.id}" title="Tap when the form is in">Consent form needed</button>`:''}${r.x?`<b class="tag plain">+${r.x}</b>`:''}<button class="x" data-del="${r.id}" aria-label="Remove">×</button></li>`}).join('')}</ul>`:'<p class="empty">Nobody signed in yet.</p>'}</div>`}).join('')
     :'<p class="empty">No groups are timetabled today.</p>';
 }
-$('#tcards').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;
+$('#tcards').addEventListener('click',e=>{const fb=e.target.closest('[data-form]');if(fb){P(+fb.dataset.form).form=false;today();return toast('Consent form marked as received',false)}
+  const b=e.target.closest('[data-del]');if(!b)return;
   const i=recs.findIndex(r=>r.id===+b.dataset.del);if(i<0)return;undo={r:recs[i],i};recs.splice(i,1);today();toast('Check-in removed',true)});
 $('#tundo').addEventListener('click',()=>{if(undo){recs.splice(undo.i,0,undo.r);undo=null;today()}$('#toast').classList.remove('on')});
 $('#hform').addEventListener('submit',e=>{e.preventDefault();const n=Math.max(1,Math.min(200,+$('#hn').value||0));
@@ -384,7 +390,7 @@ $('#hform').addEventListener('submit',e=>{e.preventDefault();const n=Math.max(1,
 function toast(msg,canUndo){$('#tmsg').textContent=msg;$('#tundo').style.display=canUndo?'':'none';$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').classList.remove('on'),6000)}
 
 /* ---------- reports ---------- */
-$('#rfu').innerHTML=F.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join('');
+$('#rfu').innerHTML=`<optgroup label="Funders">${F.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join('')}</optgroup><optgroup label="One group">${G.map(g=>`<option value="g:${g.id}">${esc(g.name)}</option>`).join('')}</optgroup>`;
 $('#rf').value=START;$('#rt').value=TODAY;
 const monday=s=>{const d=pd(s);d.setDate(d.getDate()-(d.getDay()+6)%7);return ds(d)};
 function range(){
@@ -397,10 +403,12 @@ function range(){
   return[START,TODAY];
 }
 let lastCSV='',lastText='';
+const ppl1=n=>`${fmt(n)} ${n===1?'person':'people'}`;
 function barRows(rows,max){return rows.map(([l,v,sub])=>`<div class="bar"><span>${esc(l)}</span><span class="tr"><i style="width:${max?v/max*100:0}%"></i></span>${sub?`<small>${sub}</small>`:''}</div>`).join('')}
 function reports(){
   const [from,to]=range(),fu=$('#rfu').value;
-  const gs=G.filter(g=>fu==='all'||g.fu.includes(fu)),gids=gs.map(g=>g.id);
+  const one=fu.startsWith('g:')?GM[fu.slice(2)]:null;
+  const gs=one?[one]:G.filter(g=>fu==='all'||g.fu.includes(fu)),gids=gs.map(g=>g.id);
   const rs=recs.filter(r=>r.d>=from&&r.d<=to&&gids.includes(r.g));
   let visits=0,kids=0,guests=0;const u=new Set(),sess=new Set(),byG={},byW={};
   gids.forEach(id=>byG[id]={v:0,u:new Set(),s:new Set()});
@@ -412,16 +420,17 @@ function reports(){
   const weeks=[];for(let d=pd(monday(from));ds(d)<=to;d.setDate(d.getDate()+7))weeks.push(ds(d));
   const wmax=Math.max(1,...weeks.map(w=>byW[w]||0)),step=Math.ceil(weeks.length/6);
   const top=weeks.reduce((a,w)=>(byW[w]||0)>(byW[a]||0)?w:a,weeks[0]);
-  const ageRows=[...AGES,'Not given'].filter(a=>ages[a]).map(a=>[a,ages[a],`${pct(ages[a])}% · ${fmt(ages[a])} people`]);
-  const pcRows=Object.entries(pcs).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,v,`${pct(v)}% · ${fmt(v)} people`]);
+  const ageRows=[...AGES,'Not given'].filter(a=>ages[a]).map(a=>[a,ages[a],`${pct(ages[a])}% · ${ppl1(ages[a])}`]);
+  const pcRows=Object.entries(pcs).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,v,`${pct(v)}% · ${ppl1(v)}`]);
   const gRows=gs.map(g=>[g.name,byG[g.id].v,`${fmt(byG[g.id].v)} visits · ${fmt(byG[g.id].u.size)} people · ${byG[g.id].s.size} sessions`]);
-  const fname=F.find(f=>f.id===fu).name,period=`${fmtD(from)} to ${fmtD(to)}`;
+  const fname=one?one.name:F.find(f=>f.id===fu).name,period=`${fmtD(from)} to ${fmtD(to)}`;
   const avg=sess.size?visits/sess.size:0;
-  const topAge=ageRows.slice().sort((a,b)=>b[1]-a[1])[0],pc2=pcRows.slice(0,2);
-  lastText=`Between ${fmtD(from)} and ${fmtD(to)}, the Hope Centre at Newport Minster ran ${fmt(sess.size)} sessions of ${gs.map(g=>g.name).join(', ').replace(/, ([^,]*)$/,' and $1')}. We recorded ${fmt(visits)} visits in all. ${fmt(u.size)} different people signed in by name, ${fmt(nw)} of them coming to us for the first time in this period; the total also includes ${fmt(kids)} children and family members who came with them and ${fmt(guests)} people who came without giving their name. On average ${avg.toFixed(1)} people attended each session.`+
-    (pc2.length?` Most people came from ${pc2.map(([k,v])=>`${k} (${pct(v)}%)`).join(' and ')}.`:'')+(topAge?` The largest age group was ${topAge[0]} (${pct(topAge[1])}%).`:'');
+  const topAge=ageRows.slice().sort((a,b)=>b[1]-a[1])[0],pc2=pcRows.filter(r=>r[0]!=='Rather not say').slice(0,2);
+  const young=ppl.filter(p=>YOUNG.has(p.age)).length;
+  lastText=`Between ${fmtD(from)} and ${fmtD(to)}, the Hope Centre at Newport Minster ran ${fmt(sess.size)} sessions of ${gs.map(g=>g.name).join(', ').replace(/, ([^,]*)$/,' and $1')}. We recorded ${fmt(visits)} visits in all. ${fmt(u.size)} different people signed in by name, ${fmt(nw)} of them coming to us for the first time in this period${kids||guests?`; the total also includes ${[kids?`${fmt(kids)} children and family members who came with them`:'',guests?`${fmt(guests)} people who came without giving their name`:''].filter(Boolean).join(' and ')}.`:'.'} On average ${avg.toFixed(1)} people attended each session.`+
+    (pc2.length?` The areas most people came from were ${pc2.map(([k,v])=>`${k} (${pct(v)}%)`).join(' and ')}.`:'')+(topAge?` The largest age group was ${topAge[0]} (${pct(topAge[1])}%)`:'')+(young?`, and ${fmt(young)} of the people we saw were under 18.`:topAge?'.':'');
   const q=s=>`"${String(s).replace(/"/g,'""')}"`;
-  lastCSV=['Date,Time,Group,Name,Postcode district,Age band,First visit,With them,Headcount',...rs.slice().sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t)).map(r=>{const p=r.p&&P(r.p);
+  lastCSV=['Date,Time,Group,Name,Area,Age band,First visit,With them,Headcount',...rs.slice().sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t)).map(r=>{const p=r.p&&P(r.p);
     return [r.d,r.t,GM[r.g].name,p?short(p):r.k==='head'?'Headcount':'Guest',p?p.pc:'',p?p.age:'',p&&p.j===r.d?'Yes':'',r.x||0,r.k==='head'?r.n:''].map(q).join(',')})].join('\n');
   $('#rout').innerHTML=`
   <p style="margin:0;color:var(--mut)">${esc(fname)} · ${period}</p>
