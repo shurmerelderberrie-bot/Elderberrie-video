@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hope Centre check-in</title>
-<meta name="claude:search" content="A working mock-up of a sign-in kiosk and attendance reporting tool for a church community centre, covering drop-ins, an orchestra, youth groups, worship and discipleship groups. Visitors tap the group they are attending and find their name or register once, picking their area from buttons; staff see today's register with consent-form flags for under-18s and build funder or group reports with visit counts, new people, age bands and home areas. Like a visitor management or check-in app with a grant reporting dashboard.">
+<meta name="claude:search" content="A working mock-up of a sign-in kiosk and attendance reporting tool for a church community centre, shared by a youth charity's youth café and a church's orchestra, youth, worship and discipleship groups, each shown in its own organisation's colours. Visitors tap the group they are attending and find their name or register once, picking their area from buttons; staff see today's register with consent-form flags for under-18s and build funder or group reports with visit counts, new people, age bands and home areas. Like a visitor management or check-in app with a grant reporting dashboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="icon" href="logo-teal.png">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Raleway:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--deep:#0b4b60;--cyan:#7ee6f4;--bg:light-dark(#fff,#062a36);--ink:light-dark(#0b4b60,#eafbfe);--mut:light-dark(#4f6a75,#a9c9d2);--line:light-dark(#c9eef5,#174b5c);--soft:light-dark(#e8f9fc,#0b3a4a);--card:light-dark(#fff,#0b3a4a);--k:light-dark(#7ee6f4,#0b4b60);--kink:light-dark(#0b4b60,#fff);--kbox:light-dark(rgba(255,255,255,.5),rgba(255,255,255,.08));--sh:light-dark(#0b4b60,#04202a);--btn:light-dark(#0b4b60,#7ee6f4);--btnink:light-dark(#fff,#0b4b60);--bar:light-dark(#1c7a93,#7ee6f4);--fo:light-dark(#1c7a93,#7ee6f4)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -72,6 +72,12 @@ main{flex:1}
 .stepper{display:flex;align-items:center;justify-content:center;gap:24px}
 .stepper button{width:72px;height:72px;border-radius:50%;border:0;background:#fff;color:#0b4b60;font-size:36px;font-weight:900;cursor:pointer;box-shadow:4px 4px 0 var(--sh)}
 .stepper output{font-size:48px;font-weight:900;min-width:60px}
+#v-kiosk.rv{--k:light-dark(#124bc4,#0a2a73);--kink:#fff;--kbox:rgba(255,255,255,.14);--sh:#fc7c34;--btn:#fc7c34;--btnink:#111;--fo:#fc7c34}
+.rv h1,.rv h2{font-family:Raleway,Nunito,sans-serif;font-weight:800;text-transform:uppercase}
+.rv #kq,.rv .kform input[type=text]{border-color:#fc7c34}
+.rv .names button,.rv .stepper button,.rv .ynote{color:#10254f}
+.rvlogo{height:80px;width:auto;display:block;margin-bottom:10px}
+img.dot.lg{background:#fff;object-fit:contain;width:64px;height:64px}
 .kfoot{opacity:.75;font-size:14px;margin-top:18px}
 /* staff views */
 .head{display:flex;flex-wrap:wrap;align-items:end;gap:12px 24px;justify-content:space-between;margin-bottom:22px}
@@ -142,7 +148,7 @@ blockquote{margin:0;padding:18px 20px;background:var(--soft);border-radius:14px;
     <a href="#connect">How it fits together</a>
   </nav>
 </header>
-<p class="demo">Working mock-up. The groups are yours; the days, times, people, numbers and funders are made up, and Youth Alpha and youth worship are shown as if already running. Nothing is saved; refresh to start again.</p>
+<p class="demo">Working mock-up. Youth Café times and Revive's funders come from Revive's website; other days and times, all people and numbers, and which funder pays for what are made up. Youth Alpha and youth worship are shown as if already running. Nothing is saved; refresh to start again.</p>
 <main>
   <section id="v-kiosk" class="view band"><div id="kio"></div></section>
 
@@ -167,7 +173,7 @@ blockquote{margin:0;padding:18px 20px;background:var(--soft);border-radius:14px;
 
   <section id="v-connect" class="view band"><div class="wrap">
     <h1>How it would work, and where ChurchSuite fits</h1>
-    <p class="klead" style="color:var(--mut);max-width:62ch">One tablet by the door does the capturing. Everything else, the register, the reports and the link to ChurchSuite, happens behind it without anyone filling in paper sheets.</p>
+    <p class="klead" style="color:var(--mut);max-width:62ch">One tablet by the door serves both Revive Newport and Newport Minster: each group shows in its own organisation's colours, and reports can be run for either organisation, a single funder or one group. The tablet does the capturing. Everything else, the register, the reports and the link to ChurchSuite, happens behind it without anyone filling in paper sheets.</p>
     <div class="flow">
       <div><b>Tablet by the door</b><p>A tablet on a stand in reception, running the check-in screen all day.</p></div>
       <div><b>Tap, type, done</b><p>Pick the group, type a few letters of your name. First visit: one short form, once.</p></div>
@@ -195,10 +201,11 @@ blockquote{margin:0;padding:18px 20px;background:var(--soft);border-radius:14px;
         <li><b>Privacy on the screen itself.</b> Names show as first name and initial, and only after someone starts typing, so nobody can scroll through a list of visitors.</li>
         <li><b>A way to come without giving a name.</b> Some people won't, and they still count in your numbers.</li>
         <li><b>Consent and a privacy notice</b> people can read before they register, a set time after which old records are deleted, and a short data protection impact assessment, since some visitors may be vulnerable.</li>
+        <li><b>Two organisations, one list.</b> Revive and the Minster each need to know who owns which records. A short data-sharing agreement settles who can see what.</li>
         <li><b>Young people.</b> Aspire, Youth Alpha and youth worship will have under-18s signing themselves in. They can sign in straight away, but the register flags anyone whose parent or carer consent form isn't in yet, so leaders can follow it up. Under-13s should be registered by a parent or carer.</li>
       </ul></div>
       <div><h2>Questions for us to settle</h2><ul>
-        <li>The days, times and leaders for Revive, Aspire and each discipleship group, and when Youth Alpha and youth worship will start.</li><li>Is there a main worship service as well as the youth one?</li><li>For young people, are consent forms on paper, or should they be online and linked to the register?</li>
+        <li>The days, times and leaders for Revive, Aspire and each discipleship group, and when Youth Alpha and youth worship will start.</li><li>Is there a main worship service as well as the youth one? And is Aspire run by the Minster or by someone else?</li><li>Does Revive use ChurchSuite, or its own system?</li><li>For young people, are consent forms on paper, or should they be online and linked to the register?</li>
         <li>What does each funder ask you to report? Their report forms or grant letters would tell me exactly which numbers to build.</li>
         <li>Does ChurchSuite hold Hope Centre visitors today, or only church members? Which ChurchSuite modules do you have?</li>
         <li>One tablet at reception, or one per room?</li>
@@ -234,20 +241,22 @@ const pick=a=>a[Math.floor(R()*a.length)];
 const wpick=(a,w)=>{let r=R()*w.reduce((x,y)=>x+y,0);for(let i=0;i<a.length;i++){r-=w[i];if(r<=0)return a[i]}return a[a.length-1]};
 
 const G=[
- {id:'revive',name:'Revive drop-in',days:[2,4],time:'10am–1pm',t0:600,room:'Café',col:'#d9572b',avg:22,winter:1,ageW:[0,1,8,24,40,27],fu:['warm','council']},
- {id:'aspire',name:'Aspire orchestra',days:[3],time:'4:30pm–6pm',t0:990,room:'Hall',col:'#5b4bb7',avg:18,youth:1,ageW:[6,58,14,10,10,2],fu:['arts','council']},
- {id:'alpha',name:'Youth Alpha',days:[4],time:'7pm–8:30pm',t0:1140,room:'Upper room',col:'#1f7a8c',avg:12,youth:1,wk:5,ageW:[0,80,20,0,0,0],fu:['youth','diocese']},
- {id:'yworship',name:'Youth worship',days:[0],time:'6pm–7:30pm',t0:1080,room:'Hall',col:'#c2185b',avg:24,youth:1,wk:9,ageW:[2,62,30,4,2,0],fu:['youth','diocese']},
- {id:'discmon',name:'Discipleship group (Monday)',days:[1],time:'7:30pm–9pm',t0:1170,room:'Upper room',col:'#a8740a',avg:9,ageW:[0,0,18,40,32,10],fu:['diocese']},
- {id:'disctue',name:'Discipleship group (Tuesday)',days:[2],time:'7pm–8:30pm',t0:1140,room:'Upper room',col:'#3d6e9e',avg:8,ageW:[0,0,10,30,40,20],fu:['diocese']}
+ {id:'ycsen',org:'revive',name:'Youth Café (Years 10–13)',days:[2,5],time:'5pm–7pm',t0:1020,room:'Youth Café',col:'#fc7c34',avg:22,youth:1,ageW:[0,92,8,0,0,0],fu:['tnl','gwf','nccc','wightaid']},
+ {id:'ycjun',org:'revive',name:'Youth Café (Years 7–9)',days:[3],time:'5pm–7pm',t0:1020,room:'Youth Café',col:'#124bc4',avg:26,youth:1,ageW:[0,100,0,0,0,0],fu:['tnl','gwf','nccc','wightaid']},
+ {id:'detached',org:'revive',name:'Detached youth work',days:[4],time:'Evening',t0:1110,room:'Out on the streets',col:'#124bc4',avg:15,youth:1,head:1,ageW:[0,90,10,0,0,0],fu:['tnl','nccc']},
+ {id:'aspire',org:'minster',name:'Aspire orchestra',days:[3],time:'4:30pm–6pm',t0:990,room:'Hall',col:'#5b4bb7',avg:18,youth:1,ageW:[6,58,14,10,10,2],fu:['arts']},
+ {id:'alpha',org:'minster',name:'Youth Alpha',days:[4],time:'7pm–8:30pm',t0:1140,room:'Upper room',col:'#1c7a93',avg:12,youth:1,wk:5,ageW:[0,80,20,0,0,0],fu:['youth','diocese']},
+ {id:'yworship',org:'minster',name:'Youth worship',days:[0],time:'6pm–7:30pm',t0:1080,room:'Hall',col:'#c2185b',avg:24,youth:1,wk:9,ageW:[2,62,30,4,2,0],fu:['youth','diocese']},
+ {id:'discmon',org:'minster',name:'Discipleship group (Monday)',days:[1],time:'7:30pm–9pm',t0:1170,room:'Upper room',col:'#a8740a',avg:9,ageW:[0,0,18,40,32,10],fu:['diocese']},
+ {id:'disctue',org:'minster',name:'Discipleship group (Tuesday)',days:[2],time:'7pm–8:30pm',t0:1140,room:'Upper room',col:'#0b4b60',avg:8,ageW:[0,0,10,30,40,20],fu:['diocese']}
 ];
 const GM=Object.fromEntries(G.map(g=>[g.id,g]));
-const F=[{id:'all',name:'All Hope Centre activity'},{id:'warm',name:'Warm spaces grant'},{id:'council',name:'City council wellbeing fund'},{id:'youth',name:'Youth work grant'},{id:'arts',name:'Arts and music fund'},{id:'diocese',name:'Diocesan mission fund'}];
+const F=[{id:'all',name:'Everything at the Hope Centre'},{id:'o:revive',name:'All Revive Newport sessions'},{id:'o:minster',name:'All Newport Minster groups'},{id:'tnl',name:'National Lottery Community Fund'},{id:'gwf',name:'Garfield Weston Foundation'},{id:'nccc',name:'Newport & Carisbrooke Community Council'},{id:'wightaid',name:'Wight Aid'},{id:'youth',name:'Youth work grant (example)'},{id:'arts',name:'Arts and music fund (example)'},{id:'diocese',name:'Diocesan mission fund (example)'}];
 const AGES=['Under 11','11–17','18–25','26–40','41–64','65+'];
 const YOUNG=new Set(['Under 11','11–17']);
-const PCS=['City centre','Stow Hill','Pillgwenlly','Maindee','Gaer','Shaftesbury','St Julians','Lliswerry','Bettws','Malpas','Ringland','Elsewhere in Newport','Outside Newport','Rather not say'],PCW=[16,10,14,12,6,4,5,6,4,4,4,8,4,3];
-const FIRST=['Sarah','James','Aisha','Tom','Megan','Rhys','Fatima','Gareth','Chloe','Dylan','Priya','Owen','Hannah','Mohammed','Bethan','Callum','Zainab','Lewis','Ffion','Daniel','Grace','Kai','Siân','Mark','Olivia','Ahmed','Carys','Jack','Amina','Lee','Rachel','Ellis','Nadia','Huw','Jade','Ryan','Leah','Ibrahim','Kerry','Steve','Maria','Dawn','Paul','Yusuf','Tracey','Gwen','Sam','Elena','Joan','Pat','Brian','Ruth','Kofi','Lowri','Darren','Maya','Tariq','Emma','Ben','Sue'];
-const LAST=['Jones','Williams','Davies','Evans','Thomas','Roberts','Hughes','Lewis','Morgan','Griffiths','Price','Khan','Ali','Begum','Edwards','Phillips','Walker','Ahmed','Powell','Watkins','Bevan','Rees','Hussain','Novak','Popescu','Okafor','Clarke','Hall','Owen','James'];
+const PCS=['Town centre','Pan','Barton','Fairlee','Staplers','Shide','Carisbrooke','Gunville','Parkhurst','Hunnyhill','Cowes & East Cowes','Ryde','Elsewhere on the Island','Off the Island','Rather not say'],PCW=[14,14,9,6,6,6,9,5,8,7,4,3,6,1,2];
+const FIRST=['Sarah','James','Aisha','Tom','Megan','Alfie','Fatima','Harry','Chloe','Dylan','Priya','Oscar','Hannah','Mohammed','Poppy','Callum','Zainab','Lewis','Isla','Daniel','Grace','Kai','Evie','Mark','Olivia','Ahmed','Freya','Jack','Amina','Lee','Rachel','Ellis','Nadia','Archie','Jade','Ryan','Leah','Ibrahim','Kerry','Steve','Maria','Dawn','Paul','Yusuf','Tracey','Ruby','Sam','Elena','Joan','Pat','Brian','Ruth','Kofi','Millie','Darren','Maya','Tariq','Emma','Ben','Sue'];
+const LAST=['Smith','Williams','Brown','Taylor','Thomas','Roberts','Hughes','Lewis','Morgan','Wright','Price','Khan','Ali','Begum','Edwards','Phillips','Walker','Ahmed','Wilson','Cooper','Barton','Wheeler','Hussain','Novak','Popescu','Okafor','Clarke','Hall','Moss','James'];
 
 const people=[],recs=[],regs={};let rid=0;
 const P=id=>people[id-1];
@@ -256,6 +265,7 @@ const short=p=>`${p.f} ${p.l[0]}.`;
 G.forEach(g=>{regs[g.id]=[];const j=g.wk?ds(new Date(SY,8,1+g.wk*7)):BEFORE;for(let i=0;i<Math.round(g.avg*1.3);i++)regs[g.id].push(mk(g,j).id)});
 
 function session(g,day,prog,share){
+  if(g.head){recs.push({id:++rid,d:day,t:tm(g.t0+90),g:g.id,p:null,x:0,k:'head',n:Math.round(g.avg*(.6+R()*.8))});return}
   const trend=g.winter?1+.35*prog:1+.08*prog;
   const n=Math.round(g.avg*(.82+R()*.36)*trend*share);
   const pool=[...regs[g.id]].sort(()=>R()-.5),who=[];
@@ -264,7 +274,6 @@ function session(g,day,prog,share){
   for(let i=0;i<nn;i++){const p=mk(g,day);regs[g.id].push(p.id);if(R()<.25){const o=pick(G);if(o!==g)regs[o.id].push(p.id)}who.push(p.id)}
   who.forEach(id=>recs.push({id:++rid,d:day,t:tm(g.t0+Math.floor(R()*45)),g:g.id,p:id,x:R()<.07?1:0,k:'in'}));
   if(!g.youth&&R()<.5)recs.push({id:++rid,d:day,t:tm(g.t0+Math.floor(R()*60)),g:g.id,p:null,x:0,k:'in'});
-  if(g.id==='revive'&&share===1)recs.push({id:++rid,d:day,t:tm(g.t0+110),g:g.id,p:null,x:0,k:'head',n:3+Math.floor(R()*6)});
 }
 const s0=pd(START),span=Math.max((pd(TODAY)-s0)/864e5,1);
 for(const d=new Date(s0);ds(d)<TODAY;d.setDate(d.getDate()+1)){
@@ -288,15 +297,15 @@ const K={step:'groups',all:false,g:null,q:'',rec:null,dup:false};
 let idle=0,doneT=0;
 const longDate=d=>`${DAYS[d.getDay()]} ${d.getDate()} ${MONL[d.getMonth()]}`;
 function kiosk(){
-  const el=$('#kio');clearTimeout(doneT);
+  const el=$('#kio');$('#v-kiosk').classList.toggle('rv',!!K.g&&K.step!=='groups'&&GM[K.g].org==='revive');clearTimeout(doneT);
   if(K.step==='groups'){
-    const tg=todays(),list=K.all||!tg.length?G:tg;
+    const KG=G.filter(g=>!g.head),tg=todays().filter(g=>!g.head),list=K.all||!tg.length?KG:tg;
     el.innerHTML=`<p class="kdate">${longDate(now)}</p><h1>Welcome to the Hope Centre</h1><span class="klead">Tap the group you're here for</span>
-    <div class="tiles">${list.map(g=>`<button class="tile" data-g="${g.id}"><span class="dot" style="background:${g.col}">${esc(g.name[0])}</span><span><b>${esc(g.name)}</b><small>${esc(g.time)} · ${esc(g.room)}</small></span></button>`).join('')}</div>
-    ${tg.length&&tg.length<G.length?`<button class="btn ghost" data-act="all">${K.all?"Show only today's groups":'Here for something else? See all groups'}</button>`:''}`;
+    <div class="tiles">${list.map(g=>`<button class="tile" data-g="${g.id}">${g.org==='revive'?'<img class="dot lg" src="logo-revive.png" alt="Revive">':`<span class="dot" style="background:${g.col}">${esc(g.name[0])}</span>`}<span><b>${esc(g.name)}</b><small>${esc(g.time)} · ${esc(g.room)}</small></span></button>`).join('')}</div>
+    ${tg.length&&tg.length<KG.length?`<button class="btn ghost" data-act="all">${K.all?"Show only today's groups":'Here for something else? See all groups'}</button>`:''}`;
   }else if(K.step==='find'){
     const g=GM[K.g];
-    el.innerHTML=`<button class="back" data-act="back">← Back</button><h2>${esc(g.name)}: who's signing in?</h2>
+    el.innerHTML=`<button class="back" data-act="back">← Back</button>${g.org==='revive'?'<img class="rvlogo" src="logo-revive.png" alt="Revive Newport">':''}<h2>${esc(g.name)}: who's signing in?</h2>
     <label class="klead" for="kq">Type the first few letters of your name</label>
     <input id="kq" autocomplete="off" autocapitalize="words" spellcheck="false" value="${esc(K.q)}">
     <div class="names" id="knames"></div>
@@ -326,7 +335,7 @@ function kiosk(){
     const g=GM[K.g],p=K.rec.p?P(K.rec.p):null;
     el.innerHTML=`<div class="done"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="var(--btn)"/><path d="M36 62l16 16 32-36" fill="none" stroke="var(--btnink)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <h1>You're signed in${p?', '+esc(p.f):''}</h1><span class="klead">${esc(g.name)} · ${K.rec.t}${K.dup?". You were already on today's list.":''}</span>
-    <div class="withbox"><p>Anyone with you today? Children or family</p><div class="stepper"><button data-act="minus" aria-label="One fewer">−</button><output id="kx">${K.rec.x}</output><button data-act="plus" aria-label="One more">+</button></div></div>
+    ${g.youth?'<p class="klead">Have a great time.</p>':`<div class="withbox"><p>Anyone with you today? Children or family</p><div class="stepper"><button data-act="minus" aria-label="One fewer">−</button><output id="kx">${K.rec.x}</output><button data-act="plus" aria-label="One more">+</button></div></div>`}
     <button class="btn big" data-act="finish">Finish</button><p class="kfoot">This screen goes back to the start by itself.</p></div>`;
     doneT=setTimeout(reset,15000);
   }
@@ -391,7 +400,7 @@ $('#hform').addEventListener('submit',e=>{e.preventDefault();const n=Math.max(1,
 function toast(msg,canUndo){$('#tmsg').textContent=msg;$('#tundo').style.display=canUndo?'':'none';$('#toast').classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>$('#toast').classList.remove('on'),6000)}
 
 /* ---------- reports ---------- */
-$('#rfu').innerHTML=`<optgroup label="Funders">${F.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join('')}</optgroup><optgroup label="One group">${G.map(g=>`<option value="g:${g.id}">${esc(g.name)}</option>`).join('')}</optgroup>`;
+$('#rfu').innerHTML=`<optgroup label="Organisations and funders">${F.map(f=>`<option value="${f.id}">${esc(f.name)}</option>`).join('')}</optgroup><optgroup label="One group">${G.map(g=>`<option value="g:${g.id}">${esc(g.name)}</option>`).join('')}</optgroup>`;
 $('#rf').value=START;$('#rt').value=TODAY;
 const monday=s=>{const d=pd(s);d.setDate(d.getDate()-(d.getDay()+6)%7);return ds(d)};
 function range(){
@@ -409,7 +418,7 @@ function barRows(rows,max){return rows.map(([l,v,sub])=>`<div class="bar"><span>
 function reports(){
   const [from,to]=range(),fu=$('#rfu').value;
   const one=fu.startsWith('g:')?GM[fu.slice(2)]:null;
-  const gs=one?[one]:G.filter(g=>fu==='all'||g.fu.includes(fu)),gids=gs.map(g=>g.id);
+  const gs=one?[one]:G.filter(g=>fu==='all'||(fu.startsWith('o:')?g.org===fu.slice(2):g.fu.includes(fu))),gids=gs.map(g=>g.id);
   const rs=recs.filter(r=>r.d>=from&&r.d<=to&&gids.includes(r.g));
   let visits=0,kids=0,guests=0;const u=new Set(),sess=new Set(),byG={},byW={};
   gids.forEach(id=>byG[id]={v:0,u:new Set(),s:new Set()});
@@ -428,7 +437,7 @@ function reports(){
   const avg=sess.size?visits/sess.size:0;
   const topAge=ageRows.slice().sort((a,b)=>b[1]-a[1])[0],pc2=pcRows.filter(r=>r[0]!=='Rather not say').slice(0,2);
   const young=ppl.filter(p=>YOUNG.has(p.age)).length;
-  lastText=`Between ${fmtD(from)} and ${fmtD(to)}, the Hope Centre at Newport Minster ran ${fmt(sess.size)} sessions of ${gs.map(g=>g.name).join(', ').replace(/, ([^,]*)$/,' and $1')}. We recorded ${fmt(visits)} visits in all. ${fmt(u.size)} different people signed in by name, ${fmt(nw)} of them coming to us for the first time in this period${kids||guests?`; the total also includes ${[kids?`${fmt(kids)} children and family members who came with them`:'',guests?`${fmt(guests)} people who came without giving their name`:''].filter(Boolean).join(' and ')}.`:'.'} On average ${avg.toFixed(1)} people attended each session.`+
+  lastText=`Between ${fmtD(from)} and ${fmtD(to)}, ${gs.every(g=>g.org==='revive')?'Revive Newport':gs.every(g=>g.org==='minster')?'Newport Minster':'the Hope Centre'} ran ${fmt(sess.size)} sessions of ${gs.map(g=>g.name).join(', ').replace(/, ([^,]*)$/,' and $1')}. We recorded ${fmt(visits)} visits in all. ${fmt(u.size)} different people signed in by name, ${fmt(nw)} of them coming to us for the first time in this period${kids||guests?`; the total also includes ${[kids?`${fmt(kids)} children and family members who came with them`:'',guests?`${fmt(guests)} people counted without a name (headcounts and anonymous sign-ins)`:''].filter(Boolean).join(' and ')}.`:'.'} On average ${avg.toFixed(1)} people attended each session.`+
     (pc2.length?` The areas most people came from were ${pc2.map(([k,v])=>`${k} (${pct(v)}%)`).join(' and ')}.`:'')+(topAge?` The largest age group was ${topAge[0]} (${pct(topAge[1])}%)`:'')+(young?`, and ${fmt(young)} of the people we saw were under 18.`:topAge?'.':'');
   const q=s=>`"${String(s).replace(/"/g,'""')}"`;
   lastCSV=['Date,Time,Group,Name,Area,Age band,First visit,With them,Headcount',...rs.slice().sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t)).map(r=>{const p=r.p&&P(r.p);
