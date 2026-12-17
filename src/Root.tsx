@@ -4,6 +4,13 @@ import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
 import "./Social/fonts";
 import { CardPost, cardPostSchema } from "./Social/CardPost";
+import { REELS } from "./Reels/reels";
+import {
+  calculateStoryMetadata,
+  StoryReel,
+  storyDuration,
+  storyReelSchema,
+} from "./Reels/StoryReel";
 import {
   PRODUCT_REEL_FRAMES,
   ProductReel,
@@ -101,6 +108,23 @@ export const RemotionRoot: React.FC = () => {
             footer: "Printable card · Instant download",
           }}
         />
+      </Folder>
+      {/* 9:16 Reels for Instagram and Facebook, one per entry in reels.ts */}
+      <Folder name="Reels">
+        {REELS.map((reel) => (
+          <Composition
+            key={reel.id}
+            id={reel.id}
+            component={StoryReel}
+            schema={storyReelSchema}
+            calculateMetadata={calculateStoryMetadata}
+            durationInFrames={storyDuration(reel.scenes)}
+            fps={30}
+            width={1080}
+            height={1920}
+            defaultProps={{ theme: reel.theme, scenes: reel.scenes }}
+          />
+        ))}
       </Folder>
       <Folder name="Elements">
         <Composition

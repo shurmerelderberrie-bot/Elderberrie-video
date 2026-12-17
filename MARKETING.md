@@ -38,3 +38,10 @@ A website for Elderberrie Blue is being built. When it goes live:
 - `Reel` / `Feed` / `Square` – multi-card showcase (CardShowcase)
 - `CardPost` – 4:5 still of one card for feed posts
 - `ProductReel` – 9:16 Reel for one card: listing photo, mockup video, end card
+- `Reels` folder – 31 story reels built from `src/Reels/reels.ts`. Each reel is
+  a list of scenes (title, fan, carousel, grid, age, pun, versus, print-and-fold,
+  phone checkout, step, buy on both sites, end card) on one of five backgrounds
+  (cream, blue, gingham, blush, sage). Card photos are in `public/cards/`, named
+  by their elderberrieblue.com product slug. Render with `npm run render:reels`
+  (or `npm run render:reels -- pun-cards` for one). Output goes to
+  `social/reels/new/`, with captions in `social/reels/new/CAPTIONS.md`.
