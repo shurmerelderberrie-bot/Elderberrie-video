@@ -63,7 +63,7 @@ for (const comp of reels) {
     codec: "h264",
     pixelFormat: "yuv420p",
     crf: 20,
-    output,
+    outputLocation: output,
     browserExecutable,
     concurrency: 4,
   });
