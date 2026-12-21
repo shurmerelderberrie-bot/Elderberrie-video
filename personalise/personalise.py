@@ -103,6 +103,16 @@ def personalise_front(page, spec, words):
             c.rect(x, Y(y + ch), cw, ch, stroke=0, fill=1)
         size = fit_size(line, spec["font"], spec["size"], spec["tracking"],
                         spec["max_width"], spec["min_size"])
+        label = spec.get("label")
+        if label:
+            # A soft tag in the card's paper colour, so the words stay
+            # readable on patterned or busy fronts.
+            tw = text_width(line, spec["font"], size, spec["tracking"])
+            pad = label.get("pad", 10)
+            lh = size * 0.95
+            c.setFillColor(rgb(label["colour"]), alpha=label.get("alpha", 0.92))
+            c.roundRect(spec["x"] - tw / 2 - pad * 1.6, Y(spec["baseline"]) - size * 0.28 - pad / 2,
+                        tw + pad * 3.2, lh + pad, radius=(lh + pad) / 2, stroke=0, fill=1)
         c.setFillColor(rgb(spec["colour"]))
         c.setStrokeColor(rgb(spec["colour"]))
         draw_tracked(c, line, spec["x"], Y(spec["baseline"]), spec["font"], size,

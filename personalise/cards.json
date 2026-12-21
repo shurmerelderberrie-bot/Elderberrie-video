@@ -1,90 +1,1799 @@
 {
-  "red-truck-christmas-card": {
-    "title": "Vintage Red Truck Christmas Card",
-    "drive_file": "02 Vintage Red Truck Christmas Card.pdf",
-    "template": "Love from {name}",
-    "upper": false,
-    "font": "hand",
-    "size": 17,
-    "min_size": 11,
-    "tracking": 2.2,
-    "colour": [
-      76,
-      83,
-      61
-    ],
-    "x": 210,
-    "baseline": 497,
-    "max_width": 290,
-    "max_chars": 28,
-    "inside_colour": [
-      76,
-      83,
-      61
-    ],
-    "weight": 0.25
+ "baptism-card-bold-wave": {
+  "title": "Bold Wave Baptism Card, 2 Corinthians 5:17",
+  "source": "Canva",
+  "source_id": "DAHS9C9W35Y",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   35,
+   21,
+   83
+  ],
+  "x": 210,
+  "baseline": 82,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   35,
+   21,
+   83
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
   },
-  "daisy-bouquet-birthday-card": {
-    "title": "Daisy Bouquet Birthday Card",
-    "drive_file": "10 Daisy Bouquet Birthday Card.pdf",
-    "template": "Have the best day, {name}!",
-    "upper": true,
-    "font": "hand",
-    "size": 21,
-    "min_size": 13,
-    "tracking": 3.2,
-    "colour": [
-      100,
-      125,
-      166
-    ],
-    "cover": {
-      "box": [
-        80,
-        444,
-        260,
-        26
-      ],
-      "colour": [
-        255,
-        255,
-        255
-      ]
-    },
-    "x": 210,
-    "baseline": 466,
-    "max_width": 250,
-    "max_chars": 14,
-    "inside_colour": [
-      100,
-      125,
-      166
-    ],
-    "weight": 0.55
+  "max_chars": 19
+ },
+ "baptism-card-dove": {
+  "title": "Dove Baptism Card, Psalm 139",
+  "source": "Canva",
+  "source_id": "DAHS9KYFB6k",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 24,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   42,
+   138,
+   210
+  ],
+  "x": 210,
+  "baseline": 346,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   42,
+   138,
+   210
+  ],
+  "label": {
+   "colour": [
+    168,
+    216,
+    248
+   ],
+   "pad": 10
   },
-  "stork-baby-girl-card": {
-    "title": "Stork Baby Girl Card",
-    "drive_file": "05 Stork Baby Girl Card.pdf",
-    "template": "{name}",
-    "upper": false,
-    "font": "hand",
-    "size": 34,
-    "min_size": 16,
-    "tracking": 2.5,
-    "colour": [
-      214,
-      150,
-      147
-    ],
-    "x": 210,
-    "baseline": 486,
-    "max_width": 170,
-    "max_chars": 18,
-    "inside_colour": [
-      190,
-      120,
-      118
-    ],
-    "weight": 0.6
-  }
+  "max_chars": 28
+ },
+ "baptism-card-floral-cross": {
+  "title": "Floral Cross Baptism Card, Psalm 139:14",
+  "source": "Canva",
+  "source_id": "DAHSlFkGQwI",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   97,
+   119,
+   71
+  ],
+  "x": 210,
+  "baseline": 568,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   97,
+   119,
+   71
+  ],
+  "max_chars": 28
+ },
+ "baptism-card-ocean-wave": {
+  "title": "Ocean Wave Baptism Card, Romans 15:13",
+  "source": "Canva",
+  "source_id": "DAHSk8fEdU4",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   43,
+   84,
+   175
+  ],
+  "x": 210,
+  "baseline": 166,
+  "max_width": 170,
+  "weight": 0.4,
+  "inside_colour": [
+   43,
+   84,
+   175
+  ],
+  "max_chars": 23
+ },
+ "beach-wedding-card": {
+  "title": "Beach Wedding Congratulations Card",
+  "source": "Canva",
+  "source_id": "DAHPG2tyXgg",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   43,
+   84,
+   175
+  ],
+  "x": 210,
+  "baseline": 562,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   43,
+   84,
+   175
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "berry-happy-birthday-card": {
+  "title": "A Berry Happy Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHLvCCL1D0",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   182,
+   17,
+   50
+  ],
+  "x": 210,
+  "baseline": 514,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   182,
+   17,
+   50
+  ],
+  "max_chars": 28
+ },
+ "big-squeeze-orange-birthday-card": {
+  "title": "Big Squeeze Orange Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHPX-8M0FU",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   20,
+   134,
+   75
+  ],
+  "x": 210,
+  "baseline": 310,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   20,
+   134,
+   75
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    216
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "blooming-birthday-card": {
+  "title": "Blooming Beautiful Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQPKlhGK0",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   241,
+   71,
+   45
+  ],
+  "x": 210,
+  "baseline": 259,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   241,
+   71,
+   45
+  ],
+  "max_chars": 28
+ },
+ "bunny-birthday-card": {
+  "title": "Have a Hoppy Birthday Bunny Card",
+  "source": "Canva",
+  "source_id": "DAHT40Z-Rbc",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   62,
+   100,
+   25
+  ],
+  "x": 210,
+  "baseline": 424,
+  "max_width": 170,
+  "weight": 0.4,
+  "inside_colour": [
+   62,
+   100,
+   25
+  ],
+  "label": {
+   "colour": [
+    248,
+    232,
+    232
+   ],
+   "pad": 10
+  },
+  "max_chars": 23
+ },
+ "christmas-tree-card-jolly-and-bright": {
+  "title": "Jolly and Bright Christmas Tree Card",
+  "source": "Canva",
+  "source_id": "DAHR1JISxIY",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   80,
+   98,
+   40
+  ],
+  "x": 210,
+  "baseline": 565,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   80,
+   98,
+   40
+  ],
+  "max_chars": 28
+ },
+ "daisy-birthday-card": {
+  "title": "Wishing You the Happiest of Birthdays Daisy Card",
+  "source": "Canva",
+  "source_id": "DAHNHs8dhj4",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   134,
+   119,
+   39
+  ],
+  "x": 210,
+  "baseline": 250,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   134,
+   119,
+   39
+  ],
+  "max_chars": 28
+ },
+ "daisy-bouquet-birthday-card": {
+  "title": "Daisy Bouquet Birthday Card",
+  "source": "Google Drive",
+  "source_file": "10 Daisy Bouquet Birthday Card.pdf",
+  "template": "Have the best day, {name}!",
+  "upper": true,
+  "font": "hand",
+  "size": 21,
+  "min_size": 13,
+  "tracking": 3.2,
+  "colour": [
+   100,
+   125,
+   166
+  ],
+  "cover": {
+   "box": [
+    80,
+    444,
+    260,
+    26
+   ],
+   "colour": [
+    255,
+    255,
+    255
+   ]
+  },
+  "x": 210,
+  "baseline": 466,
+  "max_width": 250,
+  "max_chars": 14,
+  "inside_colour": [
+   100,
+   125,
+   166
+  ],
+  "weight": 0.55
+ },
+ "dinosaur-birthday-card": {
+  "title": "Triceratops Dinosaur Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHSHAlwnxg",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   66,
+   89,
+   53
+  ],
+  "x": 210,
+  "baseline": 91,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   66,
+   89,
+   53
+  ],
+  "max_chars": 28
+ },
+ "engagement-card-forget-me-not": {
+  "title": "Forget-Me-Not Engagement Card",
+  "source": "Canva",
+  "source_id": "DAHQU-0AcaY",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   89,
+   98,
+   64
+  ],
+  "x": 210,
+  "baseline": 568,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   89,
+   98,
+   64
+  ],
+  "max_chars": 28
+ },
+ "engagement-card-paint-a-future": {
+  "title": "Paint a Future Together Engagement Card",
+  "source": "Canva",
+  "source_id": "DAHQUz4X8mA",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   122,
+   123,
+   130
+  ],
+  "x": 210,
+  "baseline": 469,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   122,
+   123,
+   130
+  ],
+  "label": {
+   "colour": [
+    248,
+    232,
+    224
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "eucalyptus-thank-you-card": {
+  "title": "Eucalyptus Wreath Thank You Card",
+  "source": "Canva",
+  "source_id": "DAHTbKdYE8I",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   63,
+   87,
+   59
+  ],
+  "x": 210,
+  "baseline": 511,
+  "max_width": 170,
+  "weight": 0.4,
+  "inside_colour": [
+   63,
+   87,
+   59
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 23
+ },
+ "fathers-day-bear-card": {
+  "title": "You Mean the World to Me Father's Day Card",
+  "source": "Canva",
+  "source_id": "DAHL1JN9EFs",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   115,
+   133,
+   97
+  ],
+  "x": 210,
+  "baseline": 538,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   115,
+   133,
+   97
+  ],
+  "max_chars": 28
+ },
+ "fathers-day-otter-card": {
+  "title": "I Otterly Love You Father's Day Card",
+  "source": "Canva",
+  "source_id": "DAHMA9s2GGg",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   15,
+   77,
+   149
+  ],
+  "x": 210,
+  "baseline": 556,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   15,
+   77,
+   149
+  ],
+  "max_chars": 28
+ },
+ "first-birthday-card-boy": {
+  "title": "Today You Are 1 Blue Bear First Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHYDwLbjFQ",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   54,
+   174,
+   246
+  ],
+  "x": 210,
+  "baseline": 559,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   54,
+   174,
+   246
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "first-birthday-card-girl": {
+  "title": "Today You Are 1 Pink Bear First Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHPrHqHWng",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   136,
+   111,
+   78
+  ],
+  "x": 210,
+  "baseline": 559,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   136,
+   111,
+   78
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "first-birthday-card-hip-hip-hooray": {
+  "title": "One Today, Hip Hip Hooray First Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHPq039DGw",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 22,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   114,
+   138,
+   186
+  ],
+  "x": 210,
+  "baseline": 584,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   114,
+   138,
+   186
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "floral-wedding-card": {
+  "title": "Here's to Forever Floral Wedding Card",
+  "source": "Canva",
+  "source_id": "DAHPG0UFhag",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   79,
+   92,
+   23
+  ],
+  "x": 210,
+  "baseline": 466,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   79,
+   92,
+   23
+  ],
+  "max_chars": 28
+ },
+ "fourth-birthday-card-butterfly": {
+  "title": "4 Today Butterfly Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQnM1Xdk8",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   142,
+   100,
+   115
+  ],
+  "x": 210,
+  "baseline": 472,
+  "max_width": 200,
+  "weight": 0.4,
+  "inside_colour": [
+   142,
+   100,
+   115
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "fourth-birthday-card-shark": {
+  "title": "Today You Are 4 Shark Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQnDUfZzo",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   0,
+   0,
+   0
+  ],
+  "x": 210,
+  "baseline": 508,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   0,
+   0,
+   0
+  ],
+  "label": {
+   "colour": [
+    216,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "gingham-christmas-tree-card": {
+  "title": "Merry Christmas and Happy New Year Card",
+  "source": "Canva",
+  "source_id": "DAHSZGCmjqc",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   142,
+   5,
+   11
+  ],
+  "x": 210,
+  "baseline": 418,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   142,
+   5,
+   11
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "golden-retriever-christmas-card": {
+  "title": "Golden Retriever Christmas Card",
+  "source": "Canva",
+  "source_id": "DAHR1Y4l6HE",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   219,
+   73,
+   67
+  ],
+  "x": 210,
+  "baseline": 526,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   219,
+   73,
+   67
+  ],
+  "label": {
+   "colour": [
+    208,
+    224,
+    240
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "good-luck-university-card": {
+  "title": "All the Best at University Card",
+  "source": "Canva",
+  "source_id": "DAHTbJA0hTQ",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   29,
+   51,
+   114
+  ],
+  "x": 210,
+  "baseline": 373,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   29,
+   51,
+   114
+  ],
+  "max_chars": 28
+ },
+ "goose-birthday-card-time-to-celebrate": {
+  "title": "It's Your Birthday Goose Card",
+  "source": "Canva",
+  "source_id": "DAHSHCHACnk",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   105,
+   115,
+   136
+  ],
+  "x": 210,
+  "baseline": 526,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   105,
+   115,
+   136
+  ],
+  "max_chars": 28
+ },
+ "graduation-card": {
+  "title": "So Proud of You Graduation Card",
+  "source": "Canva",
+  "source_id": "DAHQPDJznho",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   100,
+   100,
+   100
+  ],
+  "x": 210,
+  "baseline": 442,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   100,
+   100,
+   100
+  ],
+  "label": {
+   "colour": [
+    240,
+    240,
+    224
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "grandparents-pregnancy-announcement-card": {
+  "title": "You're Being Upgraded to Grandparents Card",
+  "source": "Canva",
+  "source_id": "DAHTtMDjBfw",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   192,
+   124,
+   94
+  ],
+  "x": 210,
+  "baseline": 439,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   192,
+   124,
+   94
+  ],
+  "label": {
+   "colour": [
+    240,
+    240,
+    224
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "holly-wreath-christmas-card": {
+  "title": "Holly Jolly Christmas Wreath Card",
+  "source": "Canva",
+  "source_id": "DAHSfCEftic",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   0,
+   61,
+   32
+  ],
+  "x": 210,
+  "baseline": 502,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   0,
+   61,
+   32
+  ],
+  "label": {
+   "colour": [
+    248,
+    240,
+    240
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "mistletoe-geese-christmas-card": {
+  "title": "Meet Me Under the Mistletoe Christmas Card",
+  "source": "Canva",
+  "source_id": "DAHSBZPsgqY",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   122,
+   27,
+   52
+  ],
+  "x": 210,
+  "baseline": 514,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   122,
+   27,
+   52
+  ],
+  "label": {
+   "colour": [
+    240,
+    240,
+    224
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "nativity-christmas-card-snowy-stable": {
+  "title": "Snowy Stable Nativity Christmas Card",
+  "source": "Canva",
+  "source_id": "DAHSfAwqs58",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   203,
+   65,
+   72
+  ],
+  "x": 210,
+  "baseline": 394,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   203,
+   65,
+   72
+  ],
+  "max_chars": 28
+ },
+ "nativity-christmas-card-starry-night": {
+  "title": "Starry Night Nativity Christmas Card",
+  "source": "Google Drive",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   6,
+   18,
+   90
+  ],
+  "x": 210,
+  "baseline": 565,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   6,
+   18,
+   90
+  ],
+  "label": {
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "pad": 10
+  },
+  "max_chars": 19,
+  "source_file": "03 (named Snowy Stable, but it holds the Starry Night design)"
+ },
+ "new-baby-boy-card": {
+  "title": "Welcome Little One Baby Boy Card",
+  "source": "Canva",
+  "source_id": "DAHLu8Wy_8I",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   43,
+   84,
+   175
+  ],
+  "x": 210,
+  "baseline": 385,
+  "max_width": 200,
+  "weight": 0.4,
+  "inside_colour": [
+   43,
+   84,
+   175
+  ],
+  "max_chars": 28
+ },
+ "new-baby-girl-card": {
+  "title": "Welcome Little One Baby Girl Card",
+  "source": "Canva",
+  "source_id": "DAHLvFkNkww",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   148,
+   98,
+   111
+  ],
+  "x": 210,
+  "baseline": 385,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   148,
+   98,
+   111
+  ],
+  "max_chars": 28
+ },
+ "new-home-card-hermit-crab": {
+  "title": "Hermit Crab New Home Card",
+  "source": "Canva",
+  "source_id": "DAHSw-yFH_A",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   161,
+   87,
+   68
+  ],
+  "x": 210,
+  "baseline": 418,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   161,
+   87,
+   68
+  ],
+  "max_chars": 28
+ },
+ "new-mum-card": {
+  "title": "Welcome to Motherhood New Mum Card",
+  "source": "Canva",
+  "source_id": "DAHOuyNGDpQ",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   116,
+   124,
+   93
+  ],
+  "x": 210,
+  "baseline": 496,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   116,
+   124,
+   93
+  ],
+  "max_chars": 28
+ },
+ "pregnancy-announcement-card-penguins": {
+  "title": "Penguin Family Pregnancy Announcement Card",
+  "source": "Canva",
+  "source_id": "DAHTtHaPndU",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   39,
+   115,
+   133
+  ],
+  "x": 210,
+  "baseline": 550,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   39,
+   115,
+   133
+  ],
+  "max_chars": 28
+ },
+ "quacking-birthday-card": {
+  "title": "Have a Quacking Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHNDFIVGMs",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   158,
+   112,
+   13
+  ],
+  "x": 210,
+  "baseline": 421,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   158,
+   112,
+   13
+  ],
+  "max_chars": 28
+ },
+ "ray-of-sunshine-birthday-card": {
+  "title": "Ray of Sunshine Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHN-1Pa4zI",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   43,
+   84,
+   175
+  ],
+  "x": 210,
+  "baseline": 382,
+  "max_width": 200,
+  "weight": 0.4,
+  "inside_colour": [
+   43,
+   84,
+   175
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "red-truck-christmas-card": {
+  "title": "Vintage Red Truck Christmas Card",
+  "source": "Google Drive",
+  "source_file": "02 Vintage Red Truck Christmas Card.pdf",
+  "template": "Love from {name}",
+  "upper": false,
+  "font": "hand",
+  "size": 17,
+  "min_size": 11,
+  "tracking": 2.2,
+  "colour": [
+   76,
+   83,
+   61
+  ],
+  "x": 210,
+  "baseline": 497,
+  "max_width": 290,
+  "max_chars": 28,
+  "inside_colour": [
+   76,
+   83,
+   61
+  ],
+  "weight": 0.25
+ },
+ "retirement-card": {
+  "title": "Retirement Is Calling Card",
+  "source": "Canva",
+  "source_id": "DAHPX9tM9Ck",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   84,
+   84,
+   84
+  ],
+  "x": 210,
+  "baseline": 508,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   84,
+   84,
+   84
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "second-birthday-card-squirrel": {
+  "title": "Today You Are 2 Squirrel Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHPq93nVSg",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   164,
+   100,
+   60
+  ],
+  "x": 210,
+  "baseline": 470,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   164,
+   100,
+   60
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "second-birthday-card-star": {
+  "title": "Today You Are 2 Blue Star Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQPBvEd2s",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   60,
+   143,
+   180
+  ],
+  "x": 210,
+  "baseline": 568,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   60,
+   143,
+   180
+  ],
+  "label": {
+   "colour": [
+    224,
+    240,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "silly-goose-birthday-card": {
+  "title": "Silly Goose Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQVMUr_5Y",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   43,
+   96,
+   162
+  ],
+  "x": 210,
+  "baseline": 568,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   43,
+   96,
+   162
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "still-falling-for-you-anniversary-card": {
+  "title": "Still Falling for You Anniversary Card",
+  "source": "Canva",
+  "source_id": "DAHQ4zPyZV0",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   0,
+   74,
+   173
+  ],
+  "x": 210,
+  "baseline": 508,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   0,
+   74,
+   173
+  ],
+  "max_chars": 28
+ },
+ "stork-baby-girl-card": {
+  "title": "Stork Baby Girl Card",
+  "source": "Google Drive",
+  "source_file": "05 Stork Baby Girl Card.pdf",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 34,
+  "min_size": 16,
+  "tracking": 2.5,
+  "colour": [
+   214,
+   150,
+   147
+  ],
+  "x": 210,
+  "baseline": 486,
+  "max_width": 170,
+  "max_chars": 18,
+  "inside_colour": [
+   190,
+   120,
+   118
+  ],
+  "weight": 0.6
+ },
+ "sympathy-card-forest": {
+  "title": "Sorry for Your Loss Forest Sympathy Card",
+  "source": "Canva",
+  "source_id": "DAHQm72P-ok",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   98,
+   110,
+   124
+  ],
+  "x": 210,
+  "baseline": 370,
+  "max_width": 140,
+  "weight": 0.4,
+  "inside_colour": [
+   98,
+   110,
+   124
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 19
+ },
+ "sympathy-card-here-for-you": {
+  "title": "I'm Here for You Sympathy Card",
+  "source": "Canva",
+  "source_id": "DAHPBRmZ6to",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   0,
+   0,
+   0
+  ],
+  "x": 210,
+  "baseline": 568,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   0,
+   0,
+   0
+  ],
+  "label": {
+   "colour": [
+    248,
+    248,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "teacher-thank-you-card-apple": {
+  "title": "Thank You Teacher Apple and Books Card",
+  "source": "Canva",
+  "source_id": "DAHNHl3Hiuk",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   0,
+   0,
+   0
+  ],
+  "x": 210,
+  "baseline": 154,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   0,
+   0,
+   0
+  ],
+  "label": {
+   "colour": [
+    240,
+    240,
+    224
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "teacher-thank-you-card-geese": {
+  "title": "Thank You Teacher Goose Card",
+  "source": "Canva",
+  "source_id": "DAHOu92-EsA",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   107,
+   120,
+   103
+  ],
+  "x": 210,
+  "baseline": 538,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   107,
+   120,
+   103
+  ],
+  "max_chars": 28
+ },
+ "thank-you-card-youre-the-best": {
+  "title": "Thank You, You're the Best Card",
+  "source": "Canva",
+  "source_id": "DAHSS38qv6c",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   116,
+   152,
+   197
+  ],
+  "x": 210,
+  "baseline": 454,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   116,
+   152,
+   197
+  ],
+  "max_chars": 28
+ },
+ "thanks-a-bunch-card": {
+  "title": "Thanks a Bunch Forget-Me-Not Card",
+  "source": "Canva",
+  "source_id": "DAHT44VQ4Ac",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   100,
+   125,
+   166
+  ],
+  "x": 210,
+  "baseline": 439,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   100,
+   125,
+   166
+  ],
+  "max_chars": 28
+ },
+ "third-birthday-card-monkey": {
+  "title": "Today You Are 3 Cheeky Monkey Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQm34JpVw",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   43,
+   84,
+   175
+  ],
+  "x": 210,
+  "baseline": 568,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   43,
+   84,
+   175
+  ],
+  "label": {
+   "colour": [
+    224,
+    240,
+    248
+   ],
+   "pad": 10
+  },
+  "max_chars": 28
+ },
+ "third-birthday-card-mouse": {
+  "title": "Today You Are 3 Mouse Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHQm8zuhNI",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   141,
+   101,
+   116
+  ],
+  "x": 210,
+  "baseline": 145,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   141,
+   101,
+   116
+  ],
+  "max_chars": 28
+ },
+ "welcome-sweet-baby-card": {
+  "title": "Welcome Sweet Baby Teddy Wreath Card",
+  "source": "Canva",
+  "source_id": "DAHNDI_kf78",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   98,
+   119,
+   133
+  ],
+  "x": 210,
+  "baseline": 487,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   98,
+   119,
+   133
+  ],
+  "max_chars": 28
+ },
+ "wildflower-wreath-thank-you-card": {
+  "title": "Thank You for Everything Wildflower Card",
+  "source": "Canva",
+  "source_id": "DAHPlLbylq0",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   33,
+   70,
+   21
+  ],
+  "x": 210,
+  "baseline": 559,
+  "max_width": 230,
+  "weight": 0.4,
+  "inside_colour": [
+   33,
+   70,
+   21
+  ],
+  "max_chars": 28
+ },
+ "woodland-birthday-card": {
+  "title": "A Little Birdie Told Me Woodland Birthday Card",
+  "source": "Canva",
+  "source_id": "DAHN-6h_77o",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   160,
+   98,
+   83
+  ],
+  "x": 210,
+  "baseline": 436,
+  "max_width": 200,
+  "weight": 0.4,
+  "inside_colour": [
+   160,
+   98,
+   83
+  ],
+  "max_chars": 28
+ },
+ "youre-my-jam-card": {
+  "title": "You're My Jam Strawberry Card",
+  "source": "Canva",
+  "source_id": "DAHMrCl67ek",
+  "template": "{name}",
+  "upper": false,
+  "font": "hand",
+  "size": 30,
+  "min_size": 16,
+  "tracking": 2.0,
+  "colour": [
+   0,
+   0,
+   0
+  ],
+  "x": 210,
+  "baseline": 463,
+  "max_width": 170,
+  "weight": 0.4,
+  "inside_colour": [
+   0,
+   0,
+   0
+  ],
+  "max_chars": 23
+ }
 }
