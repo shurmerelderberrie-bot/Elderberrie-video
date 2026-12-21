@@ -1,0 +1,90 @@
+{
+  "red-truck-christmas-card": {
+    "title": "Vintage Red Truck Christmas Card",
+    "drive_file": "02 Vintage Red Truck Christmas Card.pdf",
+    "template": "Love from {name}",
+    "upper": false,
+    "font": "hand",
+    "size": 17,
+    "min_size": 11,
+    "tracking": 2.2,
+    "colour": [
+      76,
+      83,
+      61
+    ],
+    "x": 210,
+    "baseline": 497,
+    "max_width": 290,
+    "max_chars": 28,
+    "inside_colour": [
+      76,
+      83,
+      61
+    ],
+    "weight": 0.25
+  },
+  "daisy-bouquet-birthday-card": {
+    "title": "Daisy Bouquet Birthday Card",
+    "drive_file": "10 Daisy Bouquet Birthday Card.pdf",
+    "template": "Have the best day, {name}!",
+    "upper": true,
+    "font": "hand",
+    "size": 21,
+    "min_size": 13,
+    "tracking": 3.2,
+    "colour": [
+      100,
+      125,
+      166
+    ],
+    "cover": {
+      "box": [
+        80,
+        444,
+        260,
+        26
+      ],
+      "colour": [
+        255,
+        255,
+        255
+      ]
+    },
+    "x": 210,
+    "baseline": 466,
+    "max_width": 250,
+    "max_chars": 14,
+    "inside_colour": [
+      100,
+      125,
+      166
+    ],
+    "weight": 0.55
+  },
+  "stork-baby-girl-card": {
+    "title": "Stork Baby Girl Card",
+    "drive_file": "05 Stork Baby Girl Card.pdf",
+    "template": "{name}",
+    "upper": false,
+    "font": "hand",
+    "size": 34,
+    "min_size": 16,
+    "tracking": 2.5,
+    "colour": [
+      214,
+      150,
+      147
+    ],
+    "x": 210,
+    "baseline": 486,
+    "max_width": 170,
+    "max_chars": 18,
+    "inside_colour": [
+      190,
+      120,
+      118
+    ],
+    "weight": 0.6
+  }
+}
