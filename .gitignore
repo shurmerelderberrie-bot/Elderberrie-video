@@ -9,3 +9,4 @@ out
 # Personalised card files (print-ready, not for the public repo)
 personalise/src/
 personalise/out/
+__pycache__/
